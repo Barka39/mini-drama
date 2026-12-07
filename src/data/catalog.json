@@ -1183,6 +1183,19 @@
       "hls": {
         "duration": 2689
       }
+    },
+    {
+      "id": "series-261208-0124",
+      "title": "Тэрбумтан аавыгаа эрж олох 50 цент",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261208-0124.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 3234.7
+      }
     }
   ]
 }
