@@ -1066,6 +1066,58 @@
       "hls": {
         "duration": 1849.2
       }
+    },
+    {
+      "id": "series-261207-1903",
+      "title": "20k Бүсгүй",
+      "tagline": "",
+      "genre": "Романс · 18+",
+      "poster": "posters/series-261207-1903.jpg",
+      "price": 3800,
+      "freeMinutes": 5,
+      "episodes": [],
+      "hls": {
+        "duration": 3008.1
+      }
+    },
+    {
+      "id": "series-261207-1907",
+      "title": "Keks syndrome",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261207-1907.jpg",
+      "price": 3800,
+      "freeMinutes": 5,
+      "episodes": [],
+      "hls": {
+        "duration": 1210.9
+      }
+    },
+    {
+      "id": "series-261207-1909",
+      "title": "Keks kadr",
+      "tagline": "",
+      "genre": "Романс · 18+",
+      "poster": "posters/series-261207-1909.jpg",
+      "price": 3800,
+      "freeMinutes": 5,
+      "episodes": [],
+      "hls": {
+        "duration": 1961.4
+      }
+    },
+    {
+      "id": "series-261207-1928",
+      "title": "Хойд аав 3",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261207-1928.jpg",
+      "price": 3800,
+      "freeMinutes": 5,
+      "episodes": [],
+      "hls": {
+        "duration": 2102.2
+      }
     }
   ]
 }
