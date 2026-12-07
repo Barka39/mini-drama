@@ -1170,6 +1170,19 @@
       "hls": {
         "duration": 3711.3
       }
+    },
+    {
+      "id": "series-261208-0054",
+      "title": "Ид шид байхгүй бурхны хүчтэй",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261208-0054.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 2689
+      }
     }
   ]
 }
