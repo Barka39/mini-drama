@@ -1118,6 +1118,58 @@
       "hls": {
         "duration": 2102.2
       }
+    },
+    {
+      "id": "series-261207-2323",
+      "title": "Эцгийн хилэн",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261207-2323.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 4142.9
+      }
+    },
+    {
+      "id": "series-261207-2332",
+      "title": "Ой санамжаа алдсан мафийн хаан",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261207-2332.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 4441.2
+      }
+    },
+    {
+      "id": "series-261207-2346",
+      "title": "Өдөр нь оюутан, шөнө нь мафийн босс",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261207-2346.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 3868.7
+      }
+    },
+    {
+      "id": "series-261208-0024",
+      "title": "Альфагийн хааны 6 ихэр",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261208-0024.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 3711.3
+      }
     }
   ]
 }
