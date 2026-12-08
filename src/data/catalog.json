@@ -1196,6 +1196,19 @@
       "hls": {
         "duration": 3234.7
       }
+    },
+    {
+      "id": "series-261208-1639",
+      "title": "Бүхнийг чадагч Брүйс",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261208-1639.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 5317.1
+      }
     }
   ]
 }
