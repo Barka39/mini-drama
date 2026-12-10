@@ -1248,6 +1248,19 @@
       "hls": {
         "duration": 2722.9
       }
+    },
+    {
+      "id": "series-261210-2238",
+      "title": "Гивлүүртэй охин 2",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261210-2238.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 2543
+      }
     }
   ]
 }
