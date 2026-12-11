@@ -1261,6 +1261,58 @@
       "hls": {
         "duration": 2543
       }
+    },
+    {
+      "id": "series-261211-2013",
+      "title": "Ихэр охид",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261211-2013.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 1839.6
+      }
+    },
+    {
+      "id": "series-261211-2023",
+      "title": "Хадам ээж",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261211-2023.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 1838.7
+      }
+    },
+    {
+      "id": "series-261211-2029",
+      "title": "Замд гээгдсэн охин",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261211-2029.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 2742.8
+      }
+    },
+    {
+      "id": "series-261211-2040",
+      "title": "Дугуй засварчин",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261211-2040.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 1933
+      }
     }
   ]
 }
