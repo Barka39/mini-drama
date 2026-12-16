@@ -1313,6 +1313,19 @@
       "hls": {
         "duration": 1933
       }
+    },
+    {
+      "id": "series-261216-2014",
+      "title": "Midnight keks",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261216-2014.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 2677.6
+      }
     }
   ]
 }
