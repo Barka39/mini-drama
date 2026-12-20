@@ -1326,6 +1326,19 @@
       "hls": {
         "duration": 2677.6
       }
+    },
+    {
+      "id": "series-261220-1105",
+      "title": "Хажуу өрөө",
+      "tagline": "",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261220-1105.jpg",
+      "price": 3800,
+      "freeMinutes": 3,
+      "episodes": [],
+      "hls": {
+        "duration": 914.2
+      }
     }
   ]
 }
