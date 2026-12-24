@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { Play } from "lucide-react";
-import { formatDuration, formatPrice, totalSeconds, watchPath } from "../data/catalog";
+import { formatDuration, formatPrice, freeSpan, totalSeconds, watchPath } from "../data/catalog";
 import { useCatalog } from "../lib/seriesAdmin";
 import { claimAccess, useAppState } from "../lib/store";
 import { supa } from "../lib/supa";
@@ -135,7 +135,7 @@ export function ClaimPage() {
         </p>
         {series.price > 0 && (
           <p className="muted small">
-            Эхний {series.freeMinutes} минутыг үнэгүй үзээд, таалагдвал QPay-ээр шууд аваарай —
+            Эхний {freeSpan(series.freeMinutes)}ыг үнэгүй үзээд, таалагдвал QPay-ээр шууд аваарай —
             бүртгэл шаардлагагүй.
           </p>
         )}

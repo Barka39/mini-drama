@@ -5,6 +5,7 @@ import {
   CATEGORY_LABEL,
   formatDuration,
   formatPrice,
+  freeSpan,
   freeEpCount,
   isAdult,
   seriesCategories,
@@ -143,7 +144,7 @@ export function SeriesPage() {
 
           {!open && (
             <p className="sd-note">
-              Эхний <strong>{series.freeMinutes} минут үнэгүй</strong> · Бүтэн кино{" "}
+              Эхний <strong>{freeSpan(series.freeMinutes)} үнэгүй</strong> · Бүтэн кино{" "}
               <strong>{formatPrice(series.price)}</strong>
             </p>
           )}

@@ -222,7 +222,9 @@ def movie_card(s, poster_path, out):
     fp = font(22, b"Bold")
     by = H - 56 - (fp.size + 22)
     if s["price"] > 0:
-        nx = pill(d, x0, by, f"▶  Эхний {int(s['free_minutes'])} минут үнэгүй", fp, True)
+        fm = s["free_minutes"]
+        span = f"{round(fm * 60)} секунд" if fm < 1 else f"{int(fm)} минут"
+        nx = pill(d, x0, by, f"▶  Эхний {span} үнэгүй", fp, True)
         pill(d, nx + 14, by, f"Бүтэн кино {fmt_price(s['price'])}", fp, False)
     else:
         pill(d, x0, by, "▶  Үнэгүй үзэх", fp, True)

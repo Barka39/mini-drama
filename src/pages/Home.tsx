@@ -6,6 +6,7 @@ import {
   formatDuration,
   isAdult,
   formatPrice,
+  freeSpan,
   seriesCategories,
   totalSeconds,
   watchPath,
@@ -198,7 +199,7 @@ export function Home() {
             </div>
             {!isOpen(s, featured) && (
               <p className="hm-hero-free">
-                Эхний {featured.freeMinutes} минут үнэгүй · Бүтэн кино {formatPrice(featured.price)}
+                Эхний {freeSpan(featured.freeMinutes)} үнэгүй · Бүтэн кино {formatPrice(featured.price)}
               </p>
             )}
           </div>

@@ -25,6 +25,11 @@ export interface Series {
   category: Category;
 }
 
+/** «3 минут» · 1 минутаас богино бол «30 секунд» */
+export function freeSpan(minutes: number): string {
+  return minutes < 1 ? `${Math.round(minutes * 60)} секунд` : `${minutes} минут`;
+}
+
 export type Category = "ai" | "erotic";
 export const CATEGORY_LABEL: Record<Category, string> = { ai: "AI кино", erotic: "Эротик кино" };
 
