@@ -1430,6 +1430,19 @@
       "hls": {
         "duration": 2398.7
       }
+    },
+    {
+      "id": "series-261225-1534",
+      "title": "Хориотой тоглоом",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261225-1534.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 1478
+      }
     }
   ]
 }
