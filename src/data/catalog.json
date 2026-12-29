@@ -1456,6 +1456,19 @@
       "hls": {
         "duration": 1778.7
       }
+    },
+    {
+      "id": "series-261229-1619",
+      "title": "Галт тэрэг",
+      "tagline": "Гэрээсээ зугтсан бүсгүй вагонд танихгүй залуутай нуугдав",
+      "genre": "Драм · 18+",
+      "poster": "posters/series-261229-1619.jpg",
+      "price": 3800,
+      "freeMinutes": 3,
+      "episodes": [],
+      "hls": {
+        "duration": 661.7
+      }
     }
   ]
 }
