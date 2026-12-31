@@ -1495,6 +1495,19 @@
       "hls": {
         "duration": 3244.8
       }
+    },
+    {
+      "id": "series-261231-1623",
+      "title": "Загалмайлсан 5 ээж",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261231-1623.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 3821.8
+      }
     }
   ]
 }
