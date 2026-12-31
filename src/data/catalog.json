@@ -1482,6 +1482,19 @@
       "hls": {
         "duration": 2051.8
       }
+    },
+    {
+      "id": "series-261231-1553",
+      "title": "Нууц задарсан зул сар",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-261231-1553.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 3244.8
+      }
     }
   ]
 }
