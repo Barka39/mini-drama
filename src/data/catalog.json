@@ -1508,6 +1508,19 @@
       "hls": {
         "duration": 3821.8
       }
+    },
+    {
+      "id": "series-270101-1616",
+      "title": "Шинэ жилээр ирсэн аав",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-270101-1616.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 6271.2
+      }
     }
   ]
 }
