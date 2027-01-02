@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><meta name="referrer" content="no-referrer">
+<script>
+if(parent!==window && localStorage.getItem("md-ads-choice-1")==="yes"){
+const id="1201127285804185";
+const q=window.fbq=function(){q.callMethod?q.callMethod.apply(q,arguments):q.queue.push(arguments)};
+q.queue=[];q.loaded=true;q.version="2.0";q.push=q;window._fbq=q;
+q("set","autoConfig",false,id);q("init",id);
+addEventListener("message",e=>{
+ if(e.source===parent && e.origin===location.origin && ["ViewContent","InitiateCheckout"].includes(e.data) && localStorage.getItem("md-ads-choice-1")==="yes") q("trackSingle",id,e.data);
+});
+const script=document.createElement("script");script.async=true;script.src="https://connect.facebook.net/en_US/fbevents.js";document.head.append(script);
+}
+</script>

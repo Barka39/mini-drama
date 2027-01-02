@@ -2,6 +2,7 @@
 //
 // Зорилго: «хэдэн хүн орсон» биш, «хаана унтарч байна» гэдгийг мэдэх.
 // Хувийн мэдээлэл хадгалахгүй — зөвхөн санамсаргүй session дугаар.
+import { marketing } from "./marketing";
 import { supa } from "./supa";
 
 export type TrackEvent =
@@ -56,6 +57,7 @@ function sessionId(): string {
 const sentOnce = new Set<string>();
 
 export function track(event: TrackEvent, seriesId?: string, ep?: number) {
+  try { marketing(event, seriesId); } catch { /* optional */ }
   const key = `${event}:${seriesId ?? ""}`;
   if (sentOnce.has(key)) return;
   sentOnce.add(key);

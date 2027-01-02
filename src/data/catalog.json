@@ -1521,6 +1521,19 @@
       "hls": {
         "duration": 6271.2
       }
+    },
+    {
+      "id": "series-270102-2118",
+      "title": "Цасан гоо",
+      "tagline": "",
+      "genre": "Драм",
+      "poster": "posters/series-270102-2118.jpg",
+      "price": 3800,
+      "freeMinutes": 15,
+      "episodes": [],
+      "hls": {
+        "duration": 4034.8
+      }
     }
   ]
 }
